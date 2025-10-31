@@ -1,0 +1,78 @@
+                     Black Box and Whitebox Testing
+
+Black Box Testing focuses on testing the functionality of the software without knowing its internal code or structure.
+The tester checks what the system does, not how it does it.
+It is mainly performed by testers or QA engineers.
+Testing a login page by entering valid and invalid usernames and passwords, without knowing how the code validates them.
+
+White Box Testing focuses on testing the internal logic, code, and structure of the program.
+The tester needs to have knowledge of programming to check how the code works.
+It is mainly performed by developers.
+Checking if all loops, conditions, and branches in the code execute properly.
+
+
+                   Non-Functional Testing and examples.
+Non-Functional Testing is a type of software testing that checks the performance, reliability, usability, and other quality attributes of a system — rather than its specific functions or features.
+It focuses on how well the system performs, not what it does.
+
+Performance Testing:   Checks how fast and responsive the system is under normal conditions.
+
+Load Testing:            Tests how the system performs under expected user load.
+
+Stress Testing:	         Determines how the system behaves under extreme conditions or heavy traffic.
+
+Usability Testing:	     Ensures the application is user-friendly and easy to navigate.
+
+Security Testing:        Verifies that the system is protected from unauthorized access or data breaches.
+
+Scalability Testing:   	 Checks if the system can handle increased workload or growth.
+
+Reliability Testing:  	 Ensures the system performs consistently without failure over time.
+
+Compatibility Testing:   Verifies the system works on different devices, browsers, and operating systems.
+
+Recovery Testing:        Tests how well the system recovers after crashes or failures.
+
+Maintainability Testing: Checks how easily the system can be modified or updated. 
+
+
+                      The significance of Integration Testing.
+Integration Testing is the process of testing the interfaces and interactions between integrated modules to ensure they function correctly as a group.
+Integration Testing is a crucial phase in software testing that focuses on verifying how different modules or components of a system work together after being combined.
+* Detects Interface Issues Early
+* Ensures System Reliability
+* Verifies Module Communication
+* Reduces Risk of Major Failures
+* Improves Software Quality
+* Supports Incremental Development
+
+
+                                Chrome browser and checks
+
+Compatibility Testing is a type of Non-Functional Testing that checks whether a software application works correctly across different environments
+* Browsers e.g. Chrome, Firefox, Safari
+* Devices e.g. Android phones, iPhones, tablets
+* Operating Systems e.g. Windows, macOS, iOS, Android
+* Network environments
+
+Example:
+*The tester tested the website on a Chrome browser probably on a desktop.
+*Then checked the same website on an iPhone 6 and found defects.
+
+
+                      Accessibility Testing and its importance.
+Accessibility Testing is a type of software testing that ensures a website or application can be easily used by people with disabilities
+* Visual impairments 
+* Hearing impairments
+* Physical disabilities (difficulty using a mouse or keyboard)
+* Cognitive or learning disabilities
+            Importance of Accessibility Testing
+1. Inclusiveness
+2. Legal Compliance
+3. Better Usability
+4. Brand Reputation
+5. Market Reach
+
+
+
+
